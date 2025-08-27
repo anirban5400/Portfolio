@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Anirban Choudhury - Full Stack Developer specializing in Laravel, React, Node.js, Python, AI integration, and modern web applications.">
+        <meta name="keywords" content="Anirban Choudhury, Full Stack Developer, Laravel, React, Node.js, Python, AI, Portfolio">
+        <meta name="author" content="Anirban Choudhury">
+        <meta property="og:title" content="Anirban Choudhury | Portfolio">
+        <meta property="og:description" content="Full Stack Developer passionate about building modern web applications and integrating AI into practical workflows.">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://anirban-choudhury.github.io/Portfolio/">
+        <meta name="twitter:card" content="summary">
+        <meta name="twitter:title" content="Anirban Choudhury | Portfolio">
+        <meta name="twitter:description" content="Full Stack Developer passionate about building modern web applications and integrating AI into practical workflows.">
+        
+        <title>Anirban Choudhury | Full Stack Developer Portfolio</title>
+        
+        <!-- Favicon -->
+        <link rel="icon" type="image/svg+xml" href="favicon.svg">
+        <link rel="icon" type="image/x-icon" href="favicon.ico">
+        <link rel="apple-touch-icon" sizes="180x180" href="favicon.svg">
+        
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        
+        <!-- Styles -->
+        <link rel="stylesheet" href="style.css">
+        
+        <!-- Theme Script (inline to prevent FOUC) -->
+        <script>
+            (function() {
+                const savedTheme = localStorage.getItem('theme') || 'dark';
+                document.documentElement.setAttribute('data-theme', savedTheme);
+            })();
+        </script>
+    </head>
+    <body>
+
+        
+        <header class="site-header">
+            <div class="header-container">
+                <div class="logo">
+                    <h1>Anirban Choudhury</h1>
+                    <span class="tagline">Full Stack Developer</span>
+                </div>
+                
+                <nav class="main-navigation" role="navigation" aria-label="Main navigation">
+                    <div class="mobile-menu-header">
+                        <span class="mobile-menu-title">Menu</span>
+                        <button class="mobile-menu-close" aria-label="Close mobile menu">✕</button>
+                    </div>
+                    <ul>
+                        <li><a href="#about" aria-label="About section"><span>About</span></a></li>
+                        <li><a href="#skills" aria-label="Skills section"><span>Skills</span></a></li>
+                        <li><a href="#projects" aria-label="Projects section"><span>Projects</span></a></li>
+                        <li><a href="#contact" aria-label="Contact section"><span>Contact</span></a></li>
+                    </ul>
+                </nav>
+                
+                <button class="theme-toggle" aria-label="Toggle dark/light theme" title="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </header>
+
+        <main id="main-content" role="main">
+            <!-- Hero Section -->
+            <section class="hero" aria-labelledby="hero-heading">
+                <div class="hero-content">
+                    <h2 id="hero-heading" class="hero-title">
+                        Building the Future with 
+                        <span class="gradient-text">Modern Technology</span>
+                    </h2>
+                    <p class="hero-description">
+                        Passionate full-stack developer specializing in scalable web applications, 
+                        AI integration, and innovative solutions that bridge technology and user experience.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-elements">
+                        <div class="element element-1">💻</div>
+                        <div class="element element-2">🚀</div>
+                        <div class="element element-3">⚡</div>
+                        <div class="element element-4">🎯</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" class="section" aria-labelledby="about-heading">
+                <div class="container">
+                    <h2 id="about-heading" class="section-title">About Me</h2>
+                    <div class="about-content">
+                        <div class="about-text">
+                            <p class="lead">
+                                Hi, I'm <strong>Anirban Choudhury</strong> — a passionate full-stack developer 
+                                dedicated to crafting exceptional digital experiences and innovative solutions.
+                            </p>
+                            <p>
+                                With expertise in modern web technologies, I specialize in building scalable 
+                                applications using <strong>Laravel, React, Node.js, and Python</strong>. 
+                                I'm particularly passionate about integrating AI into practical workflows, 
+                                working with cutting-edge tools like <strong>n8n automation, Docker, and Ollama</strong>.
+                            </p>
+                            <p>
+                                My approach combines technical excellence with user-centered design, focusing on 
+                                creating efficient solutions that make a real impact. I believe in continuous learning 
+                                and staying ahead of technology trends to deliver tomorrow's solutions today.
+                            </p>
+                        </div>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-number">5+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">50+</span>
+                                <span class="stat-label">Projects Completed</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">10+</span>
+                                <span class="stat-label">Technologies Mastered</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+                <div class="container">
+                    <h2 id="skills-heading" class="section-title">Skills & Technologies</h2>
+                    <div class="skills-grid">
+                        <div class="skill-category">
+                            <h3 class="category-title">Frontend</h3>
+                            <div class="skills-list">
+                                <span class="skill-tag">React</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">TypeScript</span>
+                                <span class="skill-tag">HTML5</span>
+                                <span class="skill-tag">CSS3</span>
+                                <span class="skill-tag">Tailwind CSS</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3 class="category-title">Backend</h3>
+                            <div class="skills-list">
+                                <span class="skill-tag">Laravel</span>
+                                <span class="skill-tag">Node.js</span>
+                                <span class="skill-tag">Python</span>
+                                <span class="skill-tag">PHP</span>
+                                <span class="skill-tag">Express.js</span>
+                                <span class="skill-tag">API Development</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3 class="category-title">DevOps & Tools</h3>
+                            <div class="skills-list">
+                                <span class="skill-tag">Docker</span>
+                                <span class="skill-tag">Git</span>
+                                <span class="skill-tag">AWS</span>
+                                <span class="skill-tag">Linux</span>
+                                <span class="skill-tag">CI/CD</span>
+                                <span class="skill-tag">n8n</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3 class="category-title">AI & Emerging Tech</h3>
+                            <div class="skills-list">
+                                <span class="skill-tag">Ollama</span>
+                                <span class="skill-tag">Machine Learning</span>
+                                <span class="skill-tag">AI Integration</span>
+                                <span class="skill-tag">Automation</span>
+                                <span class="skill-tag">LiveKit</span>
+                                <span class="skill-tag">AnythingLLM</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+                <div class="container">
+                    <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">A showcase of my recent work in full-stack development and AI integration</p>
+                    
+                    <div class="projects-grid">
+                        <article class="project-card" tabindex="0">
+                            <div class="project-image">
+                                <div class="project-icon">🐳</div>
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">Laravel + Docker Deployment</h3>
+                                <p class="project-description">
+                                    Complete containerization solution for Laravel applications with SSL, 
+                                    domain setup, and queue services. Includes production-ready deployment 
+                                    scripts and monitoring.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">Laravel</span>
+                                    <span class="tech-tag">Docker</span>
+                                    <span class="tech-tag">Nginx</span>
+                                    <span class="tech-tag">SSL</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="View Laravel Docker project">
+                                        <span>View Project</span>
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-card" tabindex="0">
+                            <div class="project-image">
+                                <div class="project-icon">🤖</div>
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">AI News Summarizer</h3>
+                                <p class="project-description">
+                                    Intelligent automation workflow using n8n and Ollama to fetch, analyze, 
+                                    and summarize latest tech news. Features text-to-speech conversion 
+                                    and custom filtering.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">n8n</span>
+                                    <span class="tech-tag">Ollama</span>
+                                    <span class="tech-tag">Python</span>
+                                    <span class="tech-tag">AI</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="View AI News Summarizer project">
+                                        <span>View Project</span>
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-card" tabindex="0">
+                            <div class="project-image">
+                                <div class="project-icon">💬</div>
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">AnythingLLM on macOS</h3>
+                                <p class="project-description">
+                                    Local AI assistant setup for document-based conversations without Docker. 
+                                    Optimized for macOS with seamless integration and privacy-focused design.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">LLM</span>
+                                    <span class="tech-tag">macOS</span>
+                                    <span class="tech-tag">JavaScript</span>
+                                    <span class="tech-tag">Local AI</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="View AnythingLLM project">
+                                        <span>View Project</span>
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="project-card" tabindex="0">
+                            <div class="project-image">
+                                <div class="project-icon">📞</div>
+                            </div>
+                            <div class="project-content">
+                                <h3 class="project-title">LiveKit + Ollama Integration</h3>
+                                <p class="project-description">
+                                    Real-time AI-powered communication platform combining LiveKit's 
+                                    infrastructure with local Ollama models for intelligent conversation features.
+                                </p>
+                                <div class="project-tech">
+                                    <span class="tech-tag">LiveKit</span>
+                                    <span class="tech-tag">Ollama</span>
+                                    <span class="tech-tag">WebRTC</span>
+                                    <span class="tech-tag">Real-time</span>
+                                </div>
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="View LiveKit Ollama project">
+                                        <span>View Project</span>
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M7 17L17 7M17 7H7M17 7V17"/>
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+                <div class="container">
+                    <h2 id="contact-heading" class="section-title">Let's Work Together</h2>
+                    <p class="section-subtitle">Ready to bring your next project to life? Let's connect and create something amazing.</p>
+                    
+                    <div class="contact-content">
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon">📧</div>
+                                <div class="contact-details">
+                                    <h3>Email</h3>
+                                    <a href="mailto:your-email@example.com" class="contact-link">your-email@example.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">🌐</div>
+                                <div class="contact-details">
+                                    <h3>Location</h3>
+                                    <span class="contact-text">Available for Remote Work</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-form">
+                            <form class="form" action="#" method="POST" novalidate>
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Name</label>
+                                    <input type="text" id="name" name="name" class="form-input" required aria-describedby="name-error">
+                                    <span class="form-error" id="name-error"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" id="email" name="email" class="form-input" required aria-describedby="email-error">
+                                    <span class="form-error" id="email-error"></span>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea id="message" name="message" class="form-textarea" rows="5" required aria-describedby="message-error"></textarea>
+                                    <span class="form-error" id="message-error"></span>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com/anirban-choudhury" target="_blank" rel="noopener noreferrer" 
+                           class="social-link" aria-label="GitHub Profile">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                            </svg>
+                        </a>
+                        
+                        <a href="https://linkedin.com/in/anirban-choudhury" target="_blank" rel="noopener noreferrer" 
+                           class="social-link" aria-label="LinkedIn Profile">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                <rect x="2" y="9" width="4" height="12"/>
+                                <circle cx="4" cy="4" r="2"/>
+                            </svg>
+                        </a>
+                        
+                        <a href="mailto:your-email@example.com" class="social-link" aria-label="Email Contact">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer" role="contentinfo">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-info">
+                        <p>&copy; 2025 Anirban Choudhury. All Rights Reserved.</p>
+                        <p class="footer-tagline">Building tomorrow's solutions today</p>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <a href="#about" class="footer-link">About</a>
+                        <a href="#projects" class="footer-link">Projects</a>
+                        <a href="#contact" class="footer-link">Contact</a>
+                    </div>
+                </div>
+                
+                <button class="back-to-top" aria-label="Back to top" title="Back to top">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 14l5-5 5 5"/>
+                    </svg>
+                </button>
+            </div>
+        </footer>
+
+        <!-- Scripts -->
+        <script src="script.js"></script>
+    </body>
+</html>
